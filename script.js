@@ -218,12 +218,12 @@ document.documentElement.classList.add('js');
       const audience = String(formData.get('audience') || '').trim();
       const audienceLabel = audienceLabels[audience] || 'Не выбран';
       const message = [
-        'Здравствуйте! Хочу записаться в KHATUEV BJJ team.',
+        'Ассаламу Алейкум! Хочу записаться на тренировки в KHATUEV BJJ team.',
         `Имя: ${name}`,
         `Телефон: ${phone}`,
         `Формат: ${audienceLabel}`,
         '',
-        'Подскажите, пожалуйста, расписание, свободные места и стоимость.'
+        'Подскажите расписание, свободные места и стоимость.'
       ].join('\n');
       const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
 

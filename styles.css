@@ -1262,7 +1262,10 @@ button {
 }
 
 .schedule-copy h2 {
-  font-size: clamp(1.9rem, 3.7vw, 3.8rem);
+  max-width: 100%;
+  font-size: clamp(1.75rem, 3.1vw, 3.15rem);
+  overflow-wrap: normal;
+  hyphens: manual;
 }
 
 .schedule-copy p:not(.eyebrow) {
@@ -1279,7 +1282,7 @@ button {
 
 .schedule-row {
   display: grid;
-  grid-template-columns: 112px minmax(0, 1fr) auto;
+  grid-template-columns: 112px minmax(0, 1fr) minmax(150px, auto);
   align-items: center;
   gap: 20px;
   padding: 24px 0;
@@ -1309,6 +1312,7 @@ button {
 }
 
 .schedule-row em {
+  max-width: 220px;
   color: rgba(242, 237, 228, 0.66);
   font-size: 0.86rem;
   font-style: normal;
